@@ -57,9 +57,9 @@ For every problem, I follow the **UMPIRE** interview methodology.
 |---------|---------|
 | September 2026 | 24 |
 | October 2026 | 24 |
-| November 2026 | 6 |
+| November 2026 | 8 |
 
-**Total Solved:** 54
+**Total Solved:** 56
 
 ---
 
